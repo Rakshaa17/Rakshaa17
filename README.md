@@ -1,4 +1,3 @@
-# 💫 About Me:
 # Hi there 👋, I'm Raksha R <br><br>## 👩‍💻 About Me  <br>- 🎓 B.E. Computer Science & Engineering <br>- 💻 Passionate about learning and growing in technology  <br>- 🚀 Focused on building a strong foundation for future growth and opportunities  <br>
 
 
