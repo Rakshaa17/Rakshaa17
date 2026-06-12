@@ -1,4 +1,19 @@
-# Hi 👋, I'm Raksha <br><br> # 💫 About Me:🎓 Computer Science Engineering Student<br>🌱 Constantly learning and exploring new areas of technology<br>💻 Interested in Software Development, Problem Solving, and Core Computer Science concepts<br>🔍 Curious about how systems work behind the scenes — from networks and operating systems to applications and software<br>🚀 Currently building projects, strengthening my technical skills, and preparing for software engineering opportunities<br>📚 Believer in continuous learning, consistency, and growth<br>⚡ Learning one step at a time, with the goal of becoming a skilled Software Engineer<br>
+# Hi 👋, I'm Raksha
+
+🎓 Computer Science Engineering Student
+
+🌱 Constantly learning and exploring new areas of technology
+
+💻 Interested in Software Development, Problem Solving, and Core Computer Science concepts
+
+🔍 Curious about how systems work behind the scenes — from networks and operating systems to applications and software
+
+🚀 Currently building projects, strengthening my technical skills, and preparing for software engineering opportunities
+
+📚 Believer in continuous learning, consistency, and growth
+
+⚡ Learning one step at a time, with the goal of becoming a skilled Software Engineer
+
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/raksha-r-822320297) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rakshapadmashali17@gmail.com) 
@@ -12,4 +27,3 @@
 
 ---
 [![](https://komarev.com/ghpvc/?username=Rakshaa17&icon=9&color=0)](https://visitcount.itsvg.in)
-
